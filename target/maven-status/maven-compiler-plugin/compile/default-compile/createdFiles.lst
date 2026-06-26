@@ -1,0 +1,8 @@
+MYLAKE\pageobjects\CheckoutPage.class
+MYLAKE\AbstractComponents\AbstractComponent.class
+MYLAKE\resources\ExtentReporterNG.class
+MYLAKE\pageobjects\OrderPage.class
+MYLAKE\pageobjects\ConfirmationPage.class
+MYLAKE\pageobjects\ProductCatalogue.class
+MYLAKE\pageobjects\CartPage.class
+MYLAKE\pageobjects\LandingPage.class
